@@ -1,0 +1,13 @@
+[
+    {
+        "id": 1,
+        "name": "Hari",
+        "subjects": {
+            "English": 80,
+            "Maths": 90,
+            "Science": 85,
+            "Tamil": 95,
+            "Social": 98
+        }
+    }
+]
